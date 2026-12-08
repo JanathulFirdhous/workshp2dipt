@@ -1,4 +1,4 @@
-[# YOLOv8 Object Detection Using Laptop Camera
+YOLOv8 Object Detection Using Laptop Camera
 
 ## Aim
 
